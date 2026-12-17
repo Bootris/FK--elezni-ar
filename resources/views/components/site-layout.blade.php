@@ -361,6 +361,9 @@
                 </nav>
                 <p>{{ $tagline }}</p>
             </div>
+            <div class="mt-5 flex sm:justify-end">
+                <x-studio-mark />
+            </div>
         </div>
     </footer>
 
